@@ -1,0 +1,8 @@
+<ActionBar title="Settings"></ActionBar>
+
+<StackLayout class="p-16">
+  <Label text="Nombre de usuario"></Label>
+  <Label class="h2" [text]="nombre$ | async" textWrap="true"></Label>
+  <Button class="btn btn-primary" text="Editar nombre de usuario"
+          [nsRouterLink]="['../usuario']"></Button>
+</StackLayout>

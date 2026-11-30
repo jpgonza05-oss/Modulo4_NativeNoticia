@@ -1,0 +1,6 @@
+<ActionBar title="Mapa"></ActionBar>
+
+<GridLayout>
+  <MapView [lat]="marcador.lat" [lng]="marcador.lng" zoom="15"
+           (ready)="alCargarMapa($event)"></MapView>
+</GridLayout>

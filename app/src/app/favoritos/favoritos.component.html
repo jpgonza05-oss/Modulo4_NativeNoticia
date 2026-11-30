@@ -1,0 +1,24 @@
+<ActionBar title="Favoritos"></ActionBar>
+
+<GridLayout>
+  @if (favoritos$ | async; as favoritos) {
+    @if (favoritos.length) {
+      <ListView [items]="favoritos">
+        <ng-template let-noticia="item">
+          <GridLayout columns="*, auto, auto" class="p-16">
+            <Label col="0" class="h4" [text]="noticia.titulo" textWrap="true"></Label>
+            <!-- Icono de libro: Leer ahora -->
+            <Label col="1" class="icono fas" text="&#xf02d;" automationText="Leer ahora"
+                   (tap)="leerAhora(noticia)"></Label>
+            <!-- Estrella: quitar de favoritos -->
+            <Label col="2" class="icono fas" text="&#xf005;" automationText="Quitar de favoritos"
+                   (tap)="quitar(noticia)"></Label>
+          </GridLayout>
+        </ng-template>
+      </ListView>
+    } @else {
+      <Label class="m-16 text-center" textWrap="true"
+             text="Aún no tienes favoritos. Márcalos con la estrella en Buscar."></Label>
+    }
+  }
+</GridLayout>

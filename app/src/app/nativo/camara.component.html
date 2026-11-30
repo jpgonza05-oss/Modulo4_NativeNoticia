@@ -1,0 +1,9 @@
+<ActionBar title="Cámara"></ActionBar>
+
+<GridLayout rows="auto, *, auto, auto" class="p-16">
+  <Label row="0" [text]="mensaje()" textWrap="true"></Label>
+  <Image row="1" [src]="foto()" stretch="aspectFit"></Image>
+  <Button row="2" class="btn btn-primary" text="Tomar foto" (tap)="tomarFoto()"></Button>
+  <Button row="3" class="btn btn-primary" text="Compartir foto" [isEnabled]="!!foto()"
+          (tap)="compartirFoto()"></Button>
+</GridLayout>

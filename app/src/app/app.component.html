@@ -1,0 +1,22 @@
+<!-- Sin deslizamiento entre pestañas para poder arrastrar el mapa -->
+<TabView androidTabsPosition="bottom" androidSwipeEnabled="false">
+  <GridLayout *tabItem="{ title: 'Inicio' }">
+    <page-router-outlet name="inicioTab"></page-router-outlet>
+  </GridLayout>
+
+  <GridLayout *tabItem="{ title: 'Buscar' }">
+    <page-router-outlet name="buscarTab"></page-router-outlet>
+  </GridLayout>
+
+  <GridLayout *tabItem="{ title: 'Favoritos' }">
+    <page-router-outlet name="favoritosTab"></page-router-outlet>
+  </GridLayout>
+
+  <GridLayout *tabItem="{ title: 'Settings' }">
+    <page-router-outlet name="ajustesTab"></page-router-outlet>
+  </GridLayout>
+
+  <GridLayout *tabItem="{ title: 'Nativo' }">
+    <page-router-outlet name="nativoTab"></page-router-outlet>
+  </GridLayout>
+</TabView>

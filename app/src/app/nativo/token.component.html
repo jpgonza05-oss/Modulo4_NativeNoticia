@@ -1,0 +1,13 @@
+<ActionBar title="Token de Firebase"></ActionBar>
+
+<ScrollView>
+  <StackLayout class="p-16">
+    <Label class="h4" [text]="push.estado()" textWrap="true"></Label>
+    @if (push.token()) {
+      <TextView [text]="push.token()" editable="false"></TextView>
+      <Button class="btn btn-primary" text="Compartir token" (tap)="enviarToken()"></Button>
+    } @else {
+      <Button class="btn btn-outline" text="Reintentar" (tap)="reintentar()"></Button>
+    }
+  </StackLayout>
+</ScrollView>

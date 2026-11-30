@@ -1,0 +1,14 @@
+<ActionBar title="Compartir"></ActionBar>
+
+<ScrollView>
+  <StackLayout class="p-16">
+    <Label class="h4" text="Texto"></Label>
+    <TextView class="input input-border" [(ngModel)]="texto"></TextView>
+    <Button class="btn btn-primary" text="Compartir texto" (tap)="compartirTexto()"></Button>
+
+    <Label class="h4 m-t-16" text="Imagen"></Label>
+    <Image [src]="imagen" height="200" stretch="aspectFit"></Image>
+    <Button class="btn btn-primary" text="Compartir imagen" (tap)="compartirImagen()"></Button>
+    <Label [text]="error()" textWrap="true"></Label>
+  </StackLayout>
+</ScrollView>

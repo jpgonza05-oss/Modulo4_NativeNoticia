@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<testsuite name="Chrome Headless 158.0.0.0 (Windows 10)" package="unit" timestamp="2026-11-30T21:22:21" id="0" hostname="DESKTOP-RIELS05" tests="6" errors="0" failures="0" time="0.004">
+  <properties>
+    <property name="browser.fullName" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"/>
+  </properties>
+  <testcase name="Reducer de lectura (Redux) el selector entrega la lista de lectura" time="0.003" classname=".Reducer de lectura (Redux)"/>
+  <testcase name="Reducer de lectura (Redux) no modifica el estado anterior" time="0.001" classname=".Reducer de lectura (Redux)"/>
+  <testcase name="Reducer de lectura (Redux) agrega una noticia con la acción leerAhora" time="0" classname=".Reducer de lectura (Redux)"/>
+  <testcase name="Reducer de lectura (Redux) no duplica una noticia repetida" time="0" classname=".Reducer de lectura (Redux)"/>
+  <testcase name="Reducer de lectura (Redux) devuelve el estado inicial ante una acción desconocida" time="0" classname=".Reducer de lectura (Redux)"/>
+  <testcase name="Reducer de lectura (Redux) coloca la lectura más reciente al inicio" time="0" classname=".Reducer de lectura (Redux)"/>
+  <system-out>
+    <![CDATA[
+]]>
+  </system-out>
+  <system-err/>
+</testsuite>

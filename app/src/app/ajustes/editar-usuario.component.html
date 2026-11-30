@@ -1,0 +1,9 @@
+<ActionBar title="Editar usuario"></ActionBar>
+
+<StackLayout class="p-16">
+  <Label text="Nuevo nombre de usuario"></Label>
+  <TextField class="input input-border" hint="Tu nombre" maxLength="40" [(ngModel)]="nombre"
+             returnKeyType="done" (returnPress)="guardar()"></TextField>
+  <Button class="btn btn-primary" text="Guardar" [isEnabled]="!!nombre.trim()"
+          (tap)="guardar()"></Button>
+</StackLayout>

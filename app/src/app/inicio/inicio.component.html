@@ -1,0 +1,22 @@
+<ActionBar title="Inicio"></ActionBar>
+
+<GridLayout rows="auto, auto, *">
+  <Label row="0" class="h2 m-x-16 m-t-16" [text]="'Hola, ' + (nombre$ | async)" textWrap="true"></Label>
+  <Label row="1" class="h3 m-x-16 m-y-8" text="Leer ahora"></Label>
+
+  @if (leyendo$ | async; as leyendo) {
+    @if (leyendo.length) {
+      <ListView row="2" [items]="leyendo">
+        <ng-template let-noticia="item">
+          <StackLayout class="p-16">
+            <Label class="h4 font-weight-bold" [text]="noticia.titulo" textWrap="true"></Label>
+            <Label [text]="noticia.resumen" textWrap="true"></Label>
+          </StackLayout>
+        </ng-template>
+      </ListView>
+    } @else {
+      <Label row="2" class="m-16 text-center" textWrap="true"
+             text="Todavía no hay lecturas. Toca «Leer ahora» en Favoritos."></Label>
+    }
+  }
+</GridLayout>

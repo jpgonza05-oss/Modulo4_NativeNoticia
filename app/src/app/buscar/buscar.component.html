@@ -1,0 +1,28 @@
+<ActionBar title="Buscar"></ActionBar>
+
+<GridLayout rows="auto, auto, *">
+  <GridLayout row="0" columns="*, auto" class="m-8">
+    <TextField col="0" class="input input-border" hint="Buscar noticias..." [(ngModel)]="texto"
+               returnKeyType="search" autocorrect="false" (returnPress)="buscar()"></TextField>
+    <Button col="1" class="btn btn-primary" text="Buscar" (tap)="buscar()"></Button>
+  </GridLayout>
+
+  @if (vista$ | async; as vista) {
+    <Label row="1" class="m-x-16 text-center" [text]="vista.mensaje" textWrap="true"
+           [visibility]="vista.mensaje ? 'visible' : 'collapse'"></Label>
+
+    <ListView row="2" [items]="vista.filas">
+      <ng-template let-fila="item">
+        <GridLayout columns="*, auto" class="p-16">
+          <StackLayout col="0">
+            <Label class="h4 font-weight-bold" [text]="fila.noticia.titulo" textWrap="true"></Label>
+            <Label [text]="fila.noticia.resumen" textWrap="true"></Label>
+          </StackLayout>
+          <!-- Estrella llena = favorito; contorno = no favorito -->
+          <Label col="1" class="icono" [class.fas]="fila.esFavorito" [class.far]="!fila.esFavorito"
+                 text="&#xf005;" (tap)="alternarFavorito(fila.noticia)"></Label>
+        </GridLayout>
+      </ng-template>
+    </ListView>
+  }
+</GridLayout>

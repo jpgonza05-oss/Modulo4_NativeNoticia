@@ -1,0 +1,9 @@
+[
+  { "id": 1, "titulo": "NativeScript permite crear apps nativas con Angular", "resumen": "Un mismo código en TypeScript genera interfaces nativas para Android e iOS.", "categoria": "Tecnología" },
+  { "id": 2, "titulo": "Redux: un estado predecible para tu aplicación", "resumen": "Acciones, reducers y selectores ordenan el flujo de datos.", "categoria": "Programación" },
+  { "id": 3, "titulo": "Express simplifica la creación de servicios web", "resumen": "Con pocas líneas se publica un endpoint GET que filtra por querystring.", "categoria": "Programación" },
+  { "id": 4, "titulo": "Ngrok expone tu servidor local en Internet", "resumen": "Un túnel HTTPS permite probar la API desde un teléfono real.", "categoria": "Herramientas" },
+  { "id": 5, "titulo": "Guardar preferencias en el dispositivo", "resumen": "ApplicationSettings conserva datos aunque se cierre la aplicación.", "categoria": "Móvil" },
+  { "id": 6, "titulo": "La selección colombiana de robótica presenta su proyecto", "resumen": "Noticia ficticia de ejemplo para probar búsquedas con y sin tildes.", "categoria": "Educación" },
+  { "id": 7, "titulo": "Música y programación: un club estudiantil ficticio", "resumen": "Estudiantes combinan sonido y código en talleres semanales.", "categoria": "Cultura" }
+]
